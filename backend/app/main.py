@@ -21,6 +21,8 @@ from app.services import raw_payload_storage
 from app.services.outgoing_webhooks import svix as svix_service
 from app.utils.exceptions import DatetimeParseError, handle_exception
 
+import utils.transport
+import utils.session
 # Configure logging to use stdout instead of stderr
 # Some platforms convert stderr logs to level.error automatically, so we must use stdout
 # This ensures platforms correctly identify log levels from JSON structured logs

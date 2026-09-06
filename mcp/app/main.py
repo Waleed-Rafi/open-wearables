@@ -14,6 +14,8 @@ from app.tools.timeseries import timeseries_router
 from app.tools.users import users_router
 from app.tools.workouts import workouts_router
 
+import utils.transport
+import utils.session
 # Configure logging
 logging.basicConfig(
     level=getattr(logging, settings.log_level.upper()),
